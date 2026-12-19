@@ -1,5 +1,11 @@
 # FetchLayer: the public-data API for 41 platforms
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetchlayer-dev/.github/main/profile/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fetchlayer-dev/.github/main/profile/assets/banner-light.svg">
+  <img alt="FetchLayer: every social platform, one structured API" src="https://raw.githubusercontent.com/fetchlayer-dev/.github/main/profile/assets/banner.png" width="100%">
+</picture>
+
 **[FetchLayer](https://fetchlayer.dev/)** is one API for public data from Reddit, X (Twitter), Instagram, TikTok, YouTube, Google, Amazon, app stores, review sites and more. Each endpoint returns clean JSON. You pay per request, starting with 30 free requests, no card and no contract. It's built and run by HootCodes LTD at [fetchlayer.dev](https://fetchlayer.dev/).
 
 ## Quick start
@@ -50,6 +56,8 @@ The [FetchLayer MCP server](https://fetchlayer.dev/mcp) gives Claude, ChatGPT, C
 - **Makers & more:** [Printables](https://fetchlayer.dev/printables-api) · [MakerWorld](https://fetchlayer.dev/makerworld-api) · [Email Finder](https://fetchlayer.dev/email-finder-api) · [Web Unblocker](https://fetchlayer.dev/web-unblocker-api)
 
 ## FetchLayer for enterprise
+
+<a href="https://fetchlayer.dev/enterprise#build"><img alt="FetchLayer Enterprise: dedicated platforms, guaranteed throughput" src="https://raw.githubusercontent.com/fetchlayer-dev/.github/main/profile/assets/enterprise.svg" width="100%"></a>
 
 Running a platform at volume? [FetchLayer Enterprise](https://fetchlayer.dev/enterprise) gives that platform infrastructure set up for your account alone, and every other platform keeps working on the same key.
 
