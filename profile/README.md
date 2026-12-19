@@ -48,6 +48,7 @@ The response is JSON, with `items[]` holding `title`, `score`, `permalink` and m
 | **[FetchLayer JavaScript & TypeScript SDK](https://github.com/fetchlayer-dev/fetchlayer-js)**: all 41 platforms, one typed client | `npm i @fetchlayer/sdk` | [API documentation](https://fetchlayer.dev/documentation) |
 | **[FetchLayer Python SDK](https://github.com/fetchlayer-dev/fetchlayer-python)**: all 41 platforms, sync and async | `pip install fetchlayer` | [PyPI](https://pypi.org/project/fetchlayer/) |
 | **[FetchLayer Go SDK](https://github.com/fetchlayer-dev/fetchlayer-go)**: all 41 platforms, typed, standard library only | `go get github.com/fetchlayer-dev/fetchlayer-go` | [pkg.go.dev](https://pkg.go.dev/github.com/fetchlayer-dev/fetchlayer-go) |
+| **[FetchLayer Rust SDK](https://github.com/fetchlayer-dev/fetchlayer-rust)**: all 41 platforms, async and blocking | `cargo add fetchlayer` | [docs.rs](https://docs.rs/fetchlayer) |
 | [FetchLayer Reddit SDK (JS/TS)](https://github.com/fetchlayer-dev/reddit-scraper-js) | `npm i @fetchlayer/reddit` | [Reddit API docs](https://fetchlayer.dev/documentation/reddit) |
 | [FetchLayer Twitter/X SDK (JS/TS)](https://github.com/fetchlayer-dev/twitter-scraper-js) | `npm i @fetchlayer/twitter` | [Twitter/X API docs](https://fetchlayer.dev/documentation/twitter) |
 | [FetchLayer TikTok SDK (JS/TS)](https://github.com/fetchlayer-dev/tiktok-scraper-js) | `npm i @fetchlayer/tiktok` | [TikTok API docs](https://fetchlayer.dev/documentation/tiktok) |
