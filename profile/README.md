@@ -37,6 +37,7 @@ The response is JSON, with `items[]` holding `title`, `score`, `permalink` and m
 | SDK | Install | Docs |
 | --- | --- | --- |
 | **[FetchLayer JavaScript & TypeScript SDK](https://github.com/fetchlayer-dev/fetchlayer-js)**: all 41 platforms, one typed client | `npm i @fetchlayer/sdk` | [API documentation](https://fetchlayer.dev/documentation) |
+| **[FetchLayer Go SDK](https://github.com/fetchlayer-dev/fetchlayer-go)**: all 41 platforms, typed, standard library only | `go get github.com/fetchlayer-dev/fetchlayer-go` | [pkg.go.dev](https://pkg.go.dev/github.com/fetchlayer-dev/fetchlayer-go) |
 | [FetchLayer Reddit SDK (JS/TS)](https://github.com/fetchlayer-dev/reddit-scraper-js) | `npm i @fetchlayer/reddit` | [Reddit API docs](https://fetchlayer.dev/documentation/reddit) |
 | [FetchLayer Twitter/X SDK (JS/TS)](https://github.com/fetchlayer-dev/twitter-scraper-js) | `npm i @fetchlayer/twitter` | [Twitter/X API docs](https://fetchlayer.dev/documentation/twitter) |
 | [FetchLayer YouTube SDK (JS/TS)](https://github.com/fetchlayer-dev/youtube-scraper-js) | `npm i @fetchlayer/youtube` | [YouTube API docs](https://fetchlayer.dev/documentation/youtube) |
