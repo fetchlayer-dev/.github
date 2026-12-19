@@ -53,6 +53,7 @@ The response is JSON, with `items[]` holding `title`, `score`, `permalink` and m
 | **[FetchLayer Rust SDK](https://github.com/fetchlayer-dev/fetchlayer-rust)**: all 41 platforms, async and blocking | `cargo add fetchlayer` | [docs.rs](https://docs.rs/fetchlayer) |
 | [FetchLayer Reddit SDK (JS/TS)](https://github.com/fetchlayer-dev/reddit-scraper-js) | `npm i @fetchlayer/reddit` | [Reddit API docs](https://fetchlayer.dev/documentation/reddit) |
 | [FetchLayer Twitter/X SDK (JS/TS)](https://github.com/fetchlayer-dev/twitter-scraper-js) | `npm i @fetchlayer/twitter` | [Twitter/X API docs](https://fetchlayer.dev/documentation/twitter) |
+| [FetchLayer X (Twitter) Search API](https://github.com/fetchlayer-dev/twitter-search-api): real-time tweet search, operators, live monitor | `npm i @fetchlayer/twitter` | [X search landing page](https://fetchlayer.dev/twitter-scraper) |
 | [FetchLayer TikTok SDK (JS/TS)](https://github.com/fetchlayer-dev/tiktok-scraper-js) | `npm i @fetchlayer/tiktok` | [TikTok API docs](https://fetchlayer.dev/documentation/tiktok) |
 | [FetchLayer YouTube SDK (JS/TS)](https://github.com/fetchlayer-dev/youtube-scraper-js) | `npm i @fetchlayer/youtube` | [YouTube API docs](https://fetchlayer.dev/documentation/youtube) |
 | [FetchLayer App Store SDK (JS/TS)](https://github.com/fetchlayer-dev/appstore-scraper-js) | `npm i @fetchlayer/appstore` | [App Store API docs](https://fetchlayer.dev/documentation/appstore) |
