@@ -40,6 +40,7 @@ The response is JSON, with `items[]` holding `title`, `score`, `permalink` and m
 | **[FetchLayer Go SDK](https://github.com/fetchlayer-dev/fetchlayer-go)**: all 41 platforms, typed, standard library only | `go get github.com/fetchlayer-dev/fetchlayer-go` | [pkg.go.dev](https://pkg.go.dev/github.com/fetchlayer-dev/fetchlayer-go) |
 | [FetchLayer Reddit SDK (JS/TS)](https://github.com/fetchlayer-dev/reddit-scraper-js) | `npm i @fetchlayer/reddit` | [Reddit API docs](https://fetchlayer.dev/documentation/reddit) |
 | [FetchLayer Twitter/X SDK (JS/TS)](https://github.com/fetchlayer-dev/twitter-scraper-js) | `npm i @fetchlayer/twitter` | [Twitter/X API docs](https://fetchlayer.dev/documentation/twitter) |
+| [FetchLayer TikTok SDK (JS/TS)](https://github.com/fetchlayer-dev/tiktok-scraper-js) | `npm i @fetchlayer/tiktok` | [TikTok API docs](https://fetchlayer.dev/documentation/tiktok) |
 | [FetchLayer YouTube SDK (JS/TS)](https://github.com/fetchlayer-dev/youtube-scraper-js) | `npm i @fetchlayer/youtube` | [YouTube API docs](https://fetchlayer.dev/documentation/youtube) |
 | [FetchLayer App Store SDK (JS/TS)](https://github.com/fetchlayer-dev/appstore-scraper-js) | `npm i @fetchlayer/appstore` | [App Store API docs](https://fetchlayer.dev/documentation/appstore) |
 
