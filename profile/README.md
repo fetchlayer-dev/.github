@@ -4,6 +4,16 @@
 
 ## Quick start
 
+**Use it from your AI agent (no code):**
+
+```bash
+npx fetchlayer
+```
+
+This finds Claude Code, Codex, Cursor, VS Code, Antigravity, OpenCode and Hermes on your machine, signs you up free and adds the FetchLayer MCP server to each one. To set it up around one platform, add its name: `npx fetchlayer reddit`, `npx fetchlayer x`, `npx fetchlayer amazon`.
+
+**Use it from code:**
+
 1. Get a free API key at [fetchlayer.dev](https://fetchlayer.dev/). It includes 30 free requests.
 2. Call any endpoint:
 
