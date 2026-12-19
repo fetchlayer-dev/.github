@@ -6,6 +6,10 @@
   <img alt="FetchLayer: every social platform, one structured API" src="https://raw.githubusercontent.com/fetchlayer-dev/.github/main/profile/assets/banner.png" width="100%">
 </picture>
 
+[![requests today](https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Frequests-today&style=flat)](https://fetchlayer.dev/)
+[![MCP tools](https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fmcp-tools&style=flat)](https://fetchlayer.dev/mcp)
+[![uptime](https://status.fetchlayer.dev/badge/fetchlayer/uptime.svg?days=30&label=uptime&component=api)](https://status.fetchlayer.dev/)
+
 **[FetchLayer](https://fetchlayer.dev/)** is one API for public data from Reddit, X (Twitter), Instagram, TikTok, YouTube, Google, Amazon, app stores, review sites and more. Each endpoint returns clean JSON. You pay per request, starting with 30 free requests, no card and no contract. It's built and run by HootCodes LTD at [fetchlayer.dev](https://fetchlayer.dev/).
 
 ## Quick start
