@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://fetchlayer.dev/documentation"><img alt="platforms" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fplatforms&amp;style=flat"></a>
-  <a href="https://fetchlayer.dev/"><img alt="requests today" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Frequests-today&amp;style=flat"></a>
-  <a href="https://fetchlayer.dev/mcp"><img alt="MCP tools" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fmcp-tools&amp;style=flat"></a>
-  <a href="https://status.fetchlayer.dev/"><img alt="uptime" src="https://status.fetchlayer.dev/badge/fetchlayer/uptime.svg?days=30&amp;label=uptime&amp;component=api"></a>
+<a href="https://fetchlayer.dev/"><img alt="requests today" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Frequests-today&amp;style=for-the-badge&amp;color=818cf8&amp;labelColor=111111"></a>&nbsp;
+<a href="https://status.fetchlayer.dev/"><img alt="uptime" src="https://status.fetchlayer.dev/badge/fetchlayer/uptime.svg?days=30&amp;label=uptime&amp;component=api"></a>&nbsp;
+<a href="https://fetchlayer.dev/mcp"><img alt="MCP tools" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fmcp-tools&amp;style=for-the-badge&amp;color=818cf8&amp;labelColor=111111"></a>&nbsp;
+<a href="https://fetchlayer.dev/documentation"><img alt="platforms" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fplatforms&amp;style=for-the-badge&amp;color=818cf8&amp;labelColor=111111"></a>
 </p>
 
 **[FetchLayer](https://fetchlayer.dev/)** is one API for public data from Reddit, X (Twitter), Instagram, TikTok, YouTube, Google, Amazon, app stores, review sites and more. Each endpoint returns clean JSON. You pay per request, starting with 30 free requests, no card and no contract. It's built and run by HootCodes LTD at [fetchlayer.dev](https://fetchlayer.dev/).
