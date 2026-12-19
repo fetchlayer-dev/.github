@@ -49,6 +49,20 @@ The [FetchLayer MCP server](https://fetchlayer.dev/mcp) gives Claude, ChatGPT, C
 - **Travel & jobs:** [Airbnb](https://fetchlayer.dev/airbnb-api) · [Booking.com](https://fetchlayer.dev/booking-api) · [Flights](https://fetchlayer.dev/flight-search-api) · [Upwork jobs](https://fetchlayer.dev/upwork-jobs-api)
 - **Makers & more:** [Printables](https://fetchlayer.dev/printables-api) · [MakerWorld](https://fetchlayer.dev/makerworld-api) · [Email Finder](https://fetchlayer.dev/email-finder-api) · [Web Unblocker](https://fetchlayer.dev/web-unblocker-api)
 
+## FetchLayer for enterprise
+
+Running a platform at volume? [FetchLayer Enterprise](https://fetchlayer.dev/enterprise) gives that platform infrastructure set up for your account alone, and every other platform keeps working on the same key.
+
+- **Dedicated platforms** from $400 a month: up to 5 requests a second, with 500k requests a month included. Instagram, TikTok, Reddit, X, Amazon, Google Maps and more.
+- **Blocks of guaranteed throughput:** each adds about 21 requests a second, sustained, roughly 55M a month.
+- **99.95% monthly uptime** on your dedicated platforms, with a private status page.
+- **24-hour support** on Slack or Telegram, from the people who run your setup.
+- **Price held up to 12 months**, in writing, month to month.
+- **Failed requests are never billed.**
+- **Live in 1 to 3 hours:** your keys work at checkout and nothing changes on your side.
+
+[Build your plan →](https://fetchlayer.dev/enterprise#build) · [Contact us](https://fetchlayer.dev/contact)
+
 ## Links
 
 [Website](https://fetchlayer.dev/) · [Documentation](https://fetchlayer.dev/documentation) · [Pricing](https://fetchlayer.dev/pricing) · [MCP server](https://fetchlayer.dev/mcp) · [Blog](https://fetchlayer.dev/blog) · [llms.txt](https://fetchlayer.dev/llms.txt) · [X @fetchlayerdev](https://x.com/fetchlayerdev)
