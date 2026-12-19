@@ -1,16 +1,18 @@
 # FetchLayer: the public-data API for 41 platforms
 
 <p align="center">
+<a href="https://fetchlayer.dev/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetchlayer-dev/.github/main/profile/assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fetchlayer-dev/.github/main/profile/assets/banner-light.svg">
   <img alt="FetchLayer: every social platform, one structured API" src="https://raw.githubusercontent.com/fetchlayer-dev/.github/main/profile/assets/banner.png" width="100%">
 </picture>
+</a>
 </p>
 
 <p align="center">
 <a href="https://fetchlayer.dev/"><img alt="requests today" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Frequests-today&amp;style=for-the-badge&amp;color=818cf8&amp;labelColor=111111"></a>&nbsp;
-<a href="https://status.fetchlayer.dev/"><img alt="uptime" src="https://status.fetchlayer.dev/badge/fetchlayer/uptime.svg?days=30&amp;label=uptime&amp;component=api"></a>&nbsp;
+<a href="https://status.fetchlayer.dev/"><img alt="uptime" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fstatus.fetchlayer.dev%2Fbadge%2Ffetchlayer%2Fuptime.json%3Fdays%3D30%26component%3Dapi%26label%3Duptime&amp;style=for-the-badge&amp;color=818cf8&amp;labelColor=111111"></a>&nbsp;
 <a href="https://fetchlayer.dev/mcp"><img alt="MCP tools" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fmcp-tools&amp;style=for-the-badge&amp;color=818cf8&amp;labelColor=111111"></a>&nbsp;
 <a href="https://fetchlayer.dev/documentation"><img alt="platforms" src="https://img.shields.io/endpoint?url=https%3A%2F%2Ffetchlayer.dev%2Fapi%2Fbadge%2Fplatforms&amp;style=for-the-badge&amp;color=818cf8&amp;labelColor=111111"></a>
 </p>
@@ -71,7 +73,7 @@ The [FetchLayer MCP server](https://fetchlayer.dev/mcp) gives Claude, ChatGPT, C
 
 ## FetchLayer for enterprise
 
-<a href="https://fetchlayer.dev/enterprise#build"><img alt="FetchLayer Enterprise: dedicated platforms, guaranteed throughput" src="https://raw.githubusercontent.com/fetchlayer-dev/.github/main/profile/assets/enterprise.svg" width="100%"></a>
+<a href="https://fetchlayer.dev/enterprise"><img alt="FetchLayer Enterprise: dedicated platforms, guaranteed throughput" src="https://raw.githubusercontent.com/fetchlayer-dev/.github/main/profile/assets/enterprise.svg" width="100%"></a>
 
 Running a platform at volume? [FetchLayer Enterprise](https://fetchlayer.dev/enterprise) gives that platform infrastructure set up for your account alone, and every other platform keeps working on the same key.
 
