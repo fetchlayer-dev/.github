@@ -1,11 +1,11 @@
-# FetchLayer: the public-data API for 41 platforms
+# FetchLayer: the public-data API for 42 platforms
 
 <p align="center">
 <a href="https://fetchlayer.dev/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fetchlayer-dev/.github/main/profile/assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fetchlayer-dev/.github/main/profile/assets/banner-light.svg">
-  <img alt="FetchLayer: every social platform, one structured API" src="https://raw.githubusercontent.com/fetchlayer-dev/.github/main/profile/assets/banner.png" width="100%">
+  <img alt="FetchLayer: public-data API for developers and AI agents" src="https://raw.githubusercontent.com/fetchlayer-dev/.github/main/profile/assets/banner.png" width="100%">
 </picture>
 </a>
 </p>
@@ -47,10 +47,10 @@ The response is JSON, with `items[]` holding `title`, `score`, `permalink` and m
 
 | SDK | Install | Docs |
 | --- | --- | --- |
-| **[FetchLayer JavaScript & TypeScript SDK](https://github.com/fetchlayer-dev/fetchlayer-js)**: all 41 platforms, one typed client | `npm i @fetchlayer/sdk` | [API documentation](https://fetchlayer.dev/documentation) |
-| **[FetchLayer Python SDK](https://github.com/fetchlayer-dev/fetchlayer-python)**: all 41 platforms, sync and async | `pip install fetchlayer` | [PyPI](https://pypi.org/project/fetchlayer/) |
-| **[FetchLayer Go SDK](https://github.com/fetchlayer-dev/fetchlayer-go)**: all 41 platforms, typed, standard library only | `go get github.com/fetchlayer-dev/fetchlayer-go` | [pkg.go.dev](https://pkg.go.dev/github.com/fetchlayer-dev/fetchlayer-go) |
-| **[FetchLayer Rust SDK](https://github.com/fetchlayer-dev/fetchlayer-rust)**: all 41 platforms, async and blocking | `cargo add fetchlayer` | [docs.rs](https://docs.rs/fetchlayer) |
+| **[FetchLayer JavaScript & TypeScript SDK](https://github.com/fetchlayer-dev/fetchlayer-js)**: 41 platforms, one typed client | `npm i @fetchlayer/sdk` | [API documentation](https://fetchlayer.dev/documentation) |
+| **[FetchLayer Python SDK](https://github.com/fetchlayer-dev/fetchlayer-python)**: 41 platforms, sync and async | `pip install fetchlayer` | [PyPI](https://pypi.org/project/fetchlayer/) |
+| **[FetchLayer Go SDK](https://github.com/fetchlayer-dev/fetchlayer-go)**: 41 platforms, typed, standard library only | `go get github.com/fetchlayer-dev/fetchlayer-go` | [pkg.go.dev](https://pkg.go.dev/github.com/fetchlayer-dev/fetchlayer-go) |
+| **[FetchLayer Rust SDK](https://github.com/fetchlayer-dev/fetchlayer-rust)**: 41 platforms, async and blocking | `cargo add fetchlayer` | [docs.rs](https://docs.rs/fetchlayer) |
 | [FetchLayer Reddit SDK (JS/TS)](https://github.com/fetchlayer-dev/reddit-scraper-js) | `npm i @fetchlayer/reddit` | [Reddit API docs](https://fetchlayer.dev/documentation/reddit) |
 | [FetchLayer Twitter/X SDK (JS/TS)](https://github.com/fetchlayer-dev/twitter-scraper-js) | `npm i @fetchlayer/twitter` | [Twitter/X API docs](https://fetchlayer.dev/documentation/twitter) |
 | [FetchLayer X (Twitter) Search API](https://github.com/fetchlayer-dev/twitter-search-api): real-time tweet search, operators, live monitor | `npm i @fetchlayer/twitter` | [X search landing page](https://fetchlayer.dev/twitter-scraper) |
